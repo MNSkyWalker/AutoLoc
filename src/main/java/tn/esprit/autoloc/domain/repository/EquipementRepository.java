@@ -1,7 +1,7 @@
 package tn.esprit.autoloc.domain.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import tn.esprit.autoloc.domain.domain.Employe;
+import tn.esprit.autoloc.domain.domain.Equipement;
 
-public interface EquipementRepository extends JpaRepository<Employe,Long> {
+public interface EquipementRepository extends JpaRepository<Equipement,Long> {
 }

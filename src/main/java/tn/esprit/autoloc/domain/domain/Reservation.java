@@ -2,7 +2,6 @@ package tn.esprit.autoloc.domain.domain;
 
 import jakarta.persistence.*;
 import lombok.*;
-import tn.esprit.autoloc.domain.domain.*;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -52,4 +51,6 @@ public class Reservation {
             inverseJoinColumns = @JoinColumn(name = "equipement_id")
     )
     private List<Equipement> equipements = new ArrayList<>();
+
 }
+

@@ -6,6 +6,8 @@ import tn.esprit.autoloc.domain.repository.VehiculeRepository;
 import tn.esprit.autoloc.domain.service.JournalisationService;
 import tn.esprit.autoloc.domain.validator.VehiculeValidator;
 
+import java.util.List;
+
 @Service
 public class VehiculeService {
 
@@ -33,4 +35,11 @@ public class VehiculeService {
                 .orElseThrow(() -> new IllegalArgumentException("Véhicule introuvable : " + id));
     }
     // modifier / supprimer / lister : conservez ce que vous avez déjà
+   public List<Vehicule> getVehiculeByAgence(Long idAgence) {
+       return repository.findByAgence_IdAgence(idAgence);
+   }
+
+   public List<Object[]> countVehiculesByAgence() {
+        return repository.countVehiculeByAgence();
+   }
 }
